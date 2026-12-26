@@ -1,0 +1,23 @@
+{
+  "name": "markdown-table-maker",
+  "version": "1.0.0",
+  "description": "Turn JavaScript objects into clean GitHub Markdown tables.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "markdown",
+    "table",
+    "github",
+    "readme",
+    "nodejs"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
